@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 通常テーマ -->
+    </style>
+
+    <style name="Theme.MyApp.Splash" parent="Theme.SplashScreen">
+        <!-- 背景色 -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <!-- 中央アイコン -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+
+        <!-- 起動後のテーマ -->
+        <item name="postSplashScreenTheme">@style/Theme.MyApp</item>
+    </style>
+
+</resources>
